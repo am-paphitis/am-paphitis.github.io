@@ -22,6 +22,8 @@ Use this to teach static deployment, branch-based releases, and the idea that de
 
 ### Before class
 1. Create a public GitHub repo.
+   - Enter ```username.github.io``` as the repository name. Replace ```username``` with your GitHub username. For example, if your username is ```ninja-terminator```, the repository name should be ```ninja-terminator.github.io```.
+   - read: https://docs.github.com/en/pages/quickstart
 2. Push this starter repo to it.
 3. Go to **Settings -> Pages** and make sure GitHub Pages is configured to use **GitHub Actions** as the source.
 4. Open the repo in GitHub and keep these tabs ready:

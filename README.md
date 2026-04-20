@@ -43,3 +43,5 @@ ruff format --check .
 - The Pages workflow only deploys on pushes to `main`.
 - The CI workflow runs on both `push` and `pull_request`.
 
+## How to use this repo
+    - See more details [here](HOWTO.md)
